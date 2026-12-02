@@ -59,7 +59,7 @@
     }
   },
   "aiProjects": {
-    "title": "Últimos Proyectos",
+    "title": "Agentes de IA & Automatización",
     "subtitle": "Proyectos para clientes reales donde, trabajando con la plataforma de atendium, integré agentes de IA a sus canales de comunicación. Mi rol: relevamiento de necesidades, redacción de instrucciones, carga de contexto, diseño de flujos en n8n e integración con plataformas externas.",
     "clientProblem": "Problema del cliente",
     "implementedSolution": "Solución implementada",
@@ -111,7 +111,6 @@
     "title": "Proyectos Destacados",
     "subtitle": "Productos diseñados para resolver problemas reales con arquitectura escalable.",
     "viewArchitecture": "Ver arquitectura",
-    "viewOtherProjects": "Ver otros proyectos",
     "tabs": {
       "featured": "Destacados",
       "systems": "Gestión & Enterprise",
@@ -265,34 +264,7 @@
     "googlePlay": "Google Play",
     "carouselCount": "Captura {current} de {total}"
   },
-  "otherProjectsModal": {
-    "title": "Otros Proyectos",
-    "subtitle": "Desarrollos adicionales, herramientas, bots y experimentos.",
-    "technologies": "Tecnologías:",
-    "screenshots": "Capturas de pantalla",
-    "enlarge": "Ampliar",
-    "footerText": "¿Quieres conocer más detalles sobre algún proyecto en específico?",
-    "contactMe": "Contáctame",
-    "closeModal": "Cerrar modal",
-    "items": {
-      "gestion-integral-pedidos": {
-        "title": "Sistema de Gestión integral de pedidos",
-        "description": "Sistema integral que permite a las dependencias públicas generar, administrar y hacer un seguimiento detallado de los pedidos de insumos y materiales de manera sencilla y centralizada."
-      },
-      "bandeja-compras-contrataciones": {
-        "title": "Bandeja compras y contrataciones",
-        "description": "La plataforma Bandeja de Compras y Contrataciones (BCC) ha sido diseñada para centralizar y optimizar la gestión de compras y contrataciones en las dependencias públicas de la provincia. Su objetivo es reducir la burocracia, mejorar la organización y garantizar la transparencia en cada operación administrativa relacionada con la adquisición de bienes y servicios."
-      },
-      "agrotech-app": {
-        "title": "Agrotech - app gestión de productos y servicios",
-        "description": "Aplicación mobile para registro de aplicación de productos agrícolas, generar reportes de rendimiento y monitoreo de siembras."
-      },
-      "portfolio-legacy": {
-        "title": "Portfolio Web - versión anterior",
-        "description": "Versión anterior de mi portafolio web. Si bien no creo que sea un proyecto bien armado fue parte de mis primeros pasos. En el mismo podrán encontrar también mis primeros proyectos prueba que realicé por cuenta propia. Tales son: PokeApp, Spotytime (clón de Spotify), Snake Game, NotesApp, entre otros. No obtuvo mantenimiento por lo que algunos proyectos pueden no estar levantados."
-      }
-    }
-  },
+
   "contact": {
     "title": "¿Tenés una idea en mente o querés sumar fuerza a tu equipo?",
     "subtitle": "Escribime y lo conversamos.",

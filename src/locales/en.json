@@ -59,7 +59,7 @@
     }
   },
   "aiProjects": {
-    "title": "Latest Projects",
+    "title": "AI Agents & Automation",
     "subtitle": "Real client projects where, working with the atendium platform, I integrated AI agents into their communication channels. My role: requirements gathering, prompt writing, context loading, n8n workflow design, and external platform integrations.",
     "clientProblem": "Client problem",
     "implementedSolution": "Implemented solution",
@@ -111,7 +111,6 @@
     "title": "Featured Projects",
     "subtitle": "Products designed to solve real problems with scalable architecture.",
     "viewArchitecture": "View architecture",
-    "viewOtherProjects": "View other projects",
     "tabs": {
       "featured": "Featured",
       "systems": "Enterprise & Systems",
@@ -265,34 +264,7 @@
     "googlePlay": "Google Play",
     "carouselCount": "Screenshot {current} of {total}"
   },
-  "otherProjectsModal": {
-    "title": "Other Projects",
-    "subtitle": "Additional developments, tools, bots, and experiments.",
-    "technologies": "Technologies:",
-    "screenshots": "Screenshots",
-    "enlarge": "Enlarge",
-    "footerText": "Want to know more details about a specific project?",
-    "contactMe": "Contact me",
-    "closeModal": "Close modal",
-    "items": {
-      "gestion-integral-pedidos": {
-        "title": "Integral Order Management System",
-        "description": "Comprehensive system allowing public agencies to generate, manage, and track detailed supplies and materials requests in a simple, centralized way."
-      },
-      "bandeja-compras-contrataciones": {
-        "title": "Purchasing & Contracting Inbox",
-        "description": "The Purchasing and Contracting Inbox (BCC) platform was designed to centralize and streamline purchasing management across provincial public agencies, reducing bureaucracy, improving organization, and ensuring transparency in administrative operations."
-      },
-      "agrotech-app": {
-        "title": "Agrotech - Product & Service Management App",
-        "description": "Mobile application for recording agricultural product applications, generating yield reports, and monitoring crop planting."
-      },
-      "portfolio-legacy": {
-        "title": "Web Portfolio - Previous Version",
-        "description": "Previous version of my web portfolio. Represents my early steps in web development, featuring initial practice projects such as PokeApp, Spotytime (Spotify clone), Snake Game, and NotesApp."
-      }
-    }
-  },
+
   "contact": {
     "title": "Have an idea in mind or want to join forces with your team?",
     "subtitle": "Write to me and let's talk about it.",
